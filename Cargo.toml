@@ -1,0 +1,11 @@
+[package]
+name = "Chat-App-Server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+actix-web = "4.12.0"
+actix-ws = "0.3.0"
+
+futures-util = "0.3.31"
+tokio = "1.48.0"
